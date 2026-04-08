@@ -38,3 +38,6 @@ Thumbs.db
 .pytest_cache/
 .coverage
 htmlcov/
+
+# Cloned third-party repos
+ms_in_silico_research/step4_tribe_simulation/tribev2/
