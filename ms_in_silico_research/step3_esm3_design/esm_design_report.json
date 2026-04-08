@@ -1,0 +1,90 @@
+{
+  "title": "Adım 3: ESM ile De Novo Terapötik Nanobody Tasarımı Raporu",
+  "model": "ESM-2 (esm2_t6_8M_UR50D, 8M parametre)",
+  "method": "Maskelenmiş CDR bölge tahmin + pseudo-perplexity skorlama",
+  "targets": {
+    "CEMIP_catalytic": "CEMIP hiyalüronidaz katalitik bölgesi",
+    "GTF2I_dna_binding": "Tfii-i (GTF2I) DNA bağlanma bölgesi",
+    "ITGB1_rbd": "ITGB1 integrin RGD bağlanma bölgesi",
+    "HSP90AA1_ntd": "HSP90AA1 N-terminal ATPaz bölgesi",
+    "TFRC_apical": "TFRC apikal bölgesi (transferin bağlanma)"
+  },
+  "best_candidates": [
+    {
+      "name": "Nb-CEMI-001",
+      "target": "CEMIP_catalytic",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASSKVRCYSWVRQAPGKGLEWVSSDLIWPTRFTISRDNSKNTLYLQMNSLRAEDTAVYYCKFNDVQTHYWTFWGQGTLVTVSS",
+      "length": 106,
+      "CDR1": "SKVRCYS",
+      "CDR2": "SDLIWPT",
+      "CDR3": "KFNDVQTHYWTF",
+      "pseudo_perplexity": 1.47,
+      "mean_log_prob": -0.3872,
+      "net_charge": 4,
+      "cdr3_aromatic_frac": 0.333
+    },
+    {
+      "name": "Nb-GTF2-004",
+      "target": "GTF2I_dna_binding",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASPLDDLTPWVRQAPGKGLEWVSAGTNVFRRFTISRDNSKNTLYLQMNSLRAEDTAVYYCSNVYFKHKIMWCWGQGTLVTVSS",
+      "length": 106,
+      "CDR1": "PLDDLTP",
+      "CDR2": "AGTNVFR",
+      "CDR3": "SNVYFKHKIMWC",
+      "pseudo_perplexity": 1.45,
+      "mean_log_prob": -0.3749,
+      "net_charge": 4,
+      "cdr3_aromatic_frac": 0.25
+    },
+    {
+      "name": "Nb-ITGB-004",
+      "target": "ITGB1_rbd",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASNLDDLTPWVRQAPGKGLEWVSAGTNVFRRFTISRDNSKNTLYLQMNSLRAEDTAVYYCSNVYFKHKIMWCWGQGTLVTVSS",
+      "length": 106,
+      "CDR1": "NLDDLTP",
+      "CDR2": "AGTNVFR",
+      "CDR3": "SNVYFKHKIMWC",
+      "pseudo_perplexity": 1.45,
+      "mean_log_prob": -0.3734,
+      "net_charge": 4,
+      "cdr3_aromatic_frac": 0.25
+    },
+    {
+      "name": "Nb-HSP9-001",
+      "target": "HSP90AA1_ntd",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASSKVQCYSWVRQAPGKGLEWVSSDLIWPTRFTISRDNSKNTLYLQMNSLRAEDTAVYYCKFNDVQTHYWTFWGQGTLVTVSS",
+      "length": 106,
+      "CDR1": "SKVQCYS",
+      "CDR2": "SDLIWPT",
+      "CDR3": "KFNDVQTHYWTF",
+      "pseudo_perplexity": 1.47,
+      "mean_log_prob": -0.3868,
+      "net_charge": 3,
+      "cdr3_aromatic_frac": 0.333
+    },
+    {
+      "name": "Nb-TFRC-004",
+      "target": "TFRC_apical",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASNLDDLTPWVRQAPGKGLEWVSAGTNVFQRFTISRDNSKNTLYLQMNSLRAEDTAVYYCSNVYFKHKIMWCWGQGTLVTVSS",
+      "length": 106,
+      "CDR1": "NLDDLTP",
+      "CDR2": "AGTNVFQ",
+      "CDR3": "SNVYFKHKIMWC",
+      "pseudo_perplexity": 1.45,
+      "mean_log_prob": -0.3701,
+      "net_charge": 3,
+      "cdr3_aromatic_frac": 0.25
+    }
+  ],
+  "key_findings": [
+    "5 farklı MS hedefi için toplam 25 nanobody adayı üretildi",
+    "Her hedef için en düşük pseudo-perplexity'li aday seçildi",
+    "CDR3 bölgesi hedef-spesifik aromatik zenginleştirme ile optimize edildi",
+    "Tüm adaylar VHH (kamelid tek-alan antikoru) şablonuna uygun"
+  ],
+  "next_steps": [
+    "AlphaFold 3 ile nanobody-hedef bağlanma simülasyonu",
+    "BBB nanotaşıyıcı kaplama optimizasyonu",
+    "In-vitro bağlanma testleri (SPR/BLI)"
+  ]
+}

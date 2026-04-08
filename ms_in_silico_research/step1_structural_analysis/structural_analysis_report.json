@@ -1,0 +1,256 @@
+{
+  "title": "Adım 1: MBP-HLA-DRB1*15:01 Yapısal Analiz Raporu",
+  "pdb_id": "1BX2",
+  "chains": {
+    "A": {
+      "role": "HLA-DRα (alfa zinciri)",
+      "n_residues": 180,
+      "sequence": "KEEHVIIQAEFYLNPDQSGEFMFDFDGDEIFHVDMAKKETVWRLEEFGRFASFEAQGALA"
+    },
+    "B": {
+      "role": "HLA-DRβ1*15:01 (beta zinciri)",
+      "n_residues": 191,
+      "sequence": "TRPRFLWQPKRECHFFNGTERVRFLDRYFYNQEESVRFDSDVGEFRAVTELGRPDAEYWN"
+    },
+    "C": {
+      "role": "MBP85-99 peptid",
+      "n_residues": 14,
+      "sequence": "ENPVVHFFKNIVTP"
+    },
+    "D": {
+      "role": "HLA-DRα (alfa zinciri)",
+      "n_residues": 180,
+      "sequence": "KEEHVIIQAEFYLNPDQSGEFMFDFDGDEIFHVDMAKKETVWRLEEFGRFASFEAQGALA"
+    },
+    "E": {
+      "role": "HLA-DRβ1*15:01 (beta zinciri)",
+      "n_residues": 189,
+      "sequence": "TRPRFLWQPKRECHFFNGTERVRFLDRYFYNQEESVRFDSDVGEFRAVTELGRPDAEYWN"
+    },
+    "F": {
+      "role": "MBP85-99 peptid",
+      "n_residues": 14,
+      "sequence": "NPVVHFFKNIVTPR"
+    }
+  },
+  "peptide_sequence": "ENPVVHFFKNIVTP",
+  "p4_pocket": {
+    "critical_residue": "DRβ-71 Alanine",
+    "mechanism": "Ala-71 küçük yan zinciri P4 cebinde Phe aromatik halkası için alan yaratır",
+    "pocket_residues": [
+      {
+        "position": 13,
+        "residue": "ARG",
+        "aa1": "R",
+        "ca_coord": [
+          47.69200134277344,
+          -5.941999912261963,
+          154.2220001220703
+        ]
+      },
+      {
+        "position": 26,
+        "residue": "PHE",
+        "aa1": "F",
+        "ca_coord": [
+          42.694000244140625,
+          -5.066999912261963,
+          159.49400329589844
+        ]
+      },
+      {
+        "position": 70,
+        "residue": "GLN",
+        "aa1": "Q",
+        "ca_coord": [
+          50.297000885009766,
+          -11.465999603271484,
+          165.6060028076172
+        ]
+      },
+      {
+        "position": 71,
+        "residue": "ALA",
+        "aa1": "A",
+        "ca_coord": [
+          47.263999938964844,
+          -11.057999610900879,
+          163.3979949951172
+        ]
+      },
+      {
+        "position": 74,
+        "residue": "ALA",
+        "aa1": "A",
+        "ca_coord": [
+          47.91400146484375,
+          -6.033999919891357,
+          164.3800048828125
+        ]
+      },
+      {
+        "position": 78,
+        "residue": "TYR",
+        "aa1": "Y",
+        "ca_coord": [
+          50.5369987487793,
+          -2.2780001163482666,
+          163.34100341796875
+        ]
+      }
+    ]
+  },
+  "anchor_distances_angstrom": {
+    "Phe91-DRb13": 6.550000190734863,
+    "Phe91-DRb26": 8.329999923706055,
+    "Phe91-DRb70": 5.670000076293945,
+    "Phe91-DRb71": 10.380000114440918,
+    "Phe91-DRb74": 8.550000190734863,
+    "Phe91-DRb78": 3.819999933242798,
+    "Phe92-DRb13": 3.440000057220459,
+    "Phe92-DRb26": 3.5199999809265137,
+    "Phe92-DRb70": 3.2899999618530273,
+    "Phe92-DRb71": 4.309999942779541,
+    "Phe92-DRb74": 3.759999990463257,
+    "Phe92-DRb78": 3.549999952316284
+  },
+  "peptide_contacts": [
+    {
+      "index": 0,
+      "resid": 85,
+      "aa": "E",
+      "p_pos": "N-flank",
+      "role": "other",
+      "n_contacts": 1,
+      "min_dist": 3.9100000858306885
+    },
+    {
+      "index": 1,
+      "resid": 86,
+      "aa": "N",
+      "p_pos": "N-flank",
+      "role": "other",
+      "n_contacts": 5,
+      "min_dist": 2.5999999046325684
+    },
+    {
+      "index": 2,
+      "resid": 87,
+      "aa": "P",
+      "p_pos": "N-flank",
+      "role": "other",
+      "n_contacts": 4,
+      "min_dist": 3.0
+    },
+    {
+      "index": 3,
+      "resid": 88,
+      "aa": "V",
+      "p_pos": "P1",
+      "role": "anchor",
+      "n_contacts": 4,
+      "min_dist": 2.640000104904175
+    },
+    {
+      "index": 4,
+      "resid": 89,
+      "aa": "V",
+      "p_pos": "P2",
+      "role": "TCR_contact",
+      "n_contacts": 7,
+      "min_dist": 3.119999885559082
+    },
+    {
+      "index": 5,
+      "resid": 90,
+      "aa": "H",
+      "p_pos": "P3",
+      "role": "TCR_contact",
+      "n_contacts": 5,
+      "min_dist": 2.8499999046325684
+    },
+    {
+      "index": 6,
+      "resid": 91,
+      "aa": "F",
+      "p_pos": "P4",
+      "role": "anchor",
+      "n_contacts": 6,
+      "min_dist": 3.75
+    },
+    {
+      "index": 7,
+      "resid": 92,
+      "aa": "F",
+      "p_pos": "P5",
+      "role": "TCR_contact",
+      "n_contacts": 9,
+      "min_dist": 3.0
+    },
+    {
+      "index": 8,
+      "resid": 93,
+      "aa": "K",
+      "p_pos": "P6",
+      "role": "anchor",
+      "n_contacts": 2,
+      "min_dist": 3.6600000858306885
+    },
+    {
+      "index": 9,
+      "resid": 94,
+      "aa": "N",
+      "p_pos": "P7",
+      "role": "other",
+      "n_contacts": 5,
+      "min_dist": 2.819999933242798
+    },
+    {
+      "index": 10,
+      "resid": 95,
+      "aa": "I",
+      "p_pos": "P8",
+      "role": "other",
+      "n_contacts": 1,
+      "min_dist": 3.990000009536743
+    },
+    {
+      "index": 11,
+      "resid": 96,
+      "aa": "V",
+      "p_pos": "P9",
+      "role": "anchor",
+      "n_contacts": 4,
+      "min_dist": 3.5299999713897705
+    },
+    {
+      "index": 12,
+      "resid": 97,
+      "aa": "T",
+      "p_pos": "C-flank",
+      "role": "other",
+      "n_contacts": 6,
+      "min_dist": 3.0999999046325684
+    },
+    {
+      "index": 13,
+      "resid": 98,
+      "aa": "P",
+      "p_pos": "C-flank",
+      "role": "other",
+      "n_contacts": 2,
+      "min_dist": 3.5799999237060547
+    }
+  ],
+  "key_findings": [
+    "P4 cebindeki DRβ-71 Ala, büyük aromatik Phe için geniş hidrofobik boşluk sağlar",
+    "P1 (Val) ve P4 (Phe) ankraj kalıntıları MHC oluğuna gömülü",
+    "P2, P3, P5 kalıntıları çözücüye açık → TCR tanıma için uygun",
+    "HLA-DRB1*15:01 MBP85-99'u yüksek affiniteyle sunar → MS otoimmünite tetikleyici"
+  ],
+  "therapeutic_targets": [
+    "P4 cebi: Peptid analogları ile tolerans indüksiyonu",
+    "Ankraj modifikasyonu: Altered peptide ligand (APL) stratejisi",
+    "TCR temas yüzeyi: İmmün yönlendirme hedefi"
+  ]
+}
